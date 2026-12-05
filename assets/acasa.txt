@@ -19,14 +19,14 @@ Materialele sunt realizate și redactate în colaborare; pentru fiecare operă e
 
 - [Argatu Ioan](https://www.instagram.com/argatu.ioan/)
 - Corbu Mihaela
+- Robaciu Robert
 
 # Ultimele actualizări
 
+*05-12-2026*
+- eseu și secvențe Corola
+
 *28-11-2026*
 - lecție Corola
-
-*25-11-2026*
-- secțiune opere (*Enigma, Ultima noapte*)
-- Ultima noapte final (lecție, secvențe, eseu)
 
 *Changelog & fișiere: [GitHub](https://github.com/Klipperboi/bac-romana/tree/main)*
