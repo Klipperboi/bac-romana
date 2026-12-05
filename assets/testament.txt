@@ -69,8 +69,7 @@ Redactează un eseu de minimum 400 de cuvinte, în care să prezinți:
 
 ## 1. Perioada interbelică
 
-- **Perioada interbelică**, puternic marcată de confruntarea dintre modernism și tradiționalism
-- moment de sincronizare a literaturii române cu literatura europeană, dar și de valorificare a influențelor autohtone
+**Perioada interbelică**, puternic marcată de confruntarea dintre modernism și tradiționalism, reprezintă un moment fast pentru literatura română, care se sincronizează cu cea europeană, păstrând însă legăturile cu tradiția. În acest context se desfășoară confruntarea dintre modernism și tradiționalism, caracteristică perioadei.
 
 ## 2. Estetica urâtului
 
@@ -183,7 +182,7 @@ Opera aparține **modernismului**, prin:
 
 === ESEU ===
 
-**Perioada interbelică**, puternic marcată de confruntarea dintre modernism și tradiționalism, este un moment de sincronizare a literaturii române cu literatura europeană, dar și de valorificare a influențelor autohtone.
+**Perioada interbelică**, puternic marcată de confruntarea dintre modernism și tradiționalism, reprezintă un moment fast pentru literatura română, care se sincronizează cu cea europeană, păstrând însă legăturile cu tradiția. În acest context se desfășoară confruntarea dintre modernism și tradiționalism, caracteristică perioadei.
 
 **Estetica urâtului** a reprezentat o mișcare artistică, inițiată de către poetul francez Charles Baudelaire, care deschide drumul literaturii spre modernism. Aceasta a fost introdusă în literatura română de către Tudor Arghezi, prin volumul „Flori de mucigai”.
 
