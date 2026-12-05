@@ -31,7 +31,7 @@ Redactează un eseu de minimum 400 de cuvinte, în care să prezinți:
 
 # Structură
 ## 1. Perioada interbelică
-**Perioada interbelică**, puternic marcată de confruntarea dintre modernism și tradiționalism, reprezintă un moment fast pentru literatura română, care se sincronizează cu cea europeană, păstrând însă legăturile cu tradiția.
+**Perioada interbelică**, puternic marcată de confruntarea dintre modernism și tradiționalism, reprezintă un moment fast pentru literatura română, care se sincronizează cu cea europeană, păstrând însă legăturile cu tradiția. În acest context se desfășoară confruntarea dintre modernism și tradiționalism, caracteristică perioadei.
 
 ## 2. Expresionismul
 **Expresionismul** este un curent artistic modernist, apărut în Germania, la începutul secolului al XX-lea.
@@ -139,7 +139,7 @@ Verbele constituie o enumerație în gradație ascendentă și accentuează idee
 
 === ESEU ===
 
-**Perioada interbelică**, puternic marcată de confruntarea dintre modernism și tradiționalism, reprezintă un moment fast pentru literatura română, care se sincronizează cu cea europeană, păstrând însă legăturile cu tradiția.
+**Perioada interbelică**, puternic marcată de confruntarea dintre modernism și tradiționalism, reprezintă un moment fast pentru literatura română, care se sincronizează cu cea europeană, păstrând însă legăturile cu tradiția. În acest context se desfășoară confruntarea dintre modernism și tradiționalism, caracteristică perioadei.
 
 **Expresionismul** este un curent modernist apărut în Germania, la începutul secolului al XX-lea. Printre trăsăturile sale se numără temele preferate, precum elanul vital și tristețea metafizică. Motivele specifice sunt strigătul, revolta, idealul întoarcerii la sufletul primitiv și respingerea civilizației. De asemenea, lumea exterioară reprezintă o proiecție a ochiului sufletesc.
 
