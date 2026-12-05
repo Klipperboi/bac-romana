@@ -2,6 +2,9 @@
 [Bac Română
 ](https://klipperboi.github.io/bac-romana/)
 
+05-12-2026:
+- secvențe și eseu Corola
+  
 28-11-2026:
 - lecție Corola
 
