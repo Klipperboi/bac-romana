@@ -10,12 +10,12 @@ Redactează un eseu de minimum 400 de cuvinte, în care să prezinți:
 - particularități ale unui text poetic studiat, aparținând modernismului
 
 # Structură
-*În curs de redactare*
+<p align = "center">*În curs de redactare*</p>
 
 === SECVENTE ===
 
-*În curs de redactare*
+<p align = "center">*În curs de redactare*</p>
 
 === ESEU ===
 
-*În curs de redactare*
+<p align = "center">*În curs de redactare*</p>
