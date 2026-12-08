@@ -1,6 +1,5 @@
 === OPERA ===
 
-*În curs de redactare*
 
 === LECTIE ===
 # Cerință
@@ -10,12 +9,10 @@ Redactează un eseu de minimum 400 de cuvinte, în care să prezinți:
 - particularități ale unui text poetic studiat, aparținând modernismului
 
 # Structură
-<p align = "center">*În curs de redactare*</p>
+
 
 === SECVENTE ===
 
-<p align = "center">*În curs de redactare*</p>
 
 === ESEU ===
 
-<p align = "center">*În curs de redactare*</p>
