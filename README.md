@@ -2,6 +2,9 @@
 [Bac Română
 ](https://klipperboi.github.io/bac-romana/)
 
+08-12-2026:
+- intrare Joc secund
+
 05-12-2026:
 - secvențe și eseu Corola
   
