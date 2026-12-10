@@ -1,4 +1,3 @@
-
 const menuToggle = document.getElementById("menu-toggle");
 const sidebar = document.getElementById("sidebar");
 const pages = document.querySelectorAll(".content-box");
@@ -373,7 +372,7 @@ document.addEventListener("click", event => {
     if (
         sidebar.classList.contains("open") &&
         !sidebar.contains(event.target) &&
-        !menuToggle.contains(event.target)
+        !event.target.closest(".mobile-header")
     ) {
         closeMenu();
     }
@@ -448,4 +447,74 @@ downloadPDF.addEventListener("click", () => {
     if (!currentPage) return;
 
     window.print();
+});
+
+const STORAGE_THEME = "bac_theme";
+
+const themeRoot = document.documentElement;
+const themeButtons = document.querySelectorAll(".theme-toggle");
+
+function applyTheme(theme) {
+    const isDark = theme === "dark";
+
+    themeRoot.dataset.theme = isDark ? "dark" : "light";
+
+    themeButtons.forEach(button => {
+        const label = button.querySelector(".theme-label");
+
+        button.setAttribute(
+            "aria-label",
+            isDark
+                ? "Activează modul luminos"
+                : "Activează modul întunecat"
+        );
+
+        button.setAttribute(
+            "aria-pressed",
+            String(isDark)
+        );
+
+        button.title = isDark
+            ? "Mod luminos"
+            : "Mod întunecat";
+
+        if (label) {
+            label.textContent = isDark
+                ? "Mod luminos"
+                : "Mod întunecat";
+        }
+    });
+}
+
+function toggleTheme() {
+    const nextTheme =
+        themeRoot.dataset.theme === "dark"
+            ? "light"
+            : "dark";
+
+    applyTheme(nextTheme);
+
+    try {
+        localStorage.setItem(STORAGE_THEME, nextTheme);
+    } catch {}
+}
+
+themeButtons.forEach(button => {
+    button.addEventListener("click", toggleTheme);
+});
+
+applyTheme(
+    themeRoot.dataset.theme === "dark"
+        ? "dark"
+        : "light"
+);
+
+window.addEventListener("storage", event => {
+    if (event.key === STORAGE_THEME) {
+        applyTheme(
+            event.newValue === "dark"
+                ? "dark"
+                : "light"
+        );
+    }
 });
