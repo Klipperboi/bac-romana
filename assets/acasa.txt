@@ -23,10 +23,10 @@ Materialele sunt realizate și redactate în colaborare; pentru fiecare operă e
 
 # Ultimele actualizări
 
+*10-12-2026*
+- mod întunecat / luminos
+
 *08-12-2026*
 - intrare Joc secund
-
-*05-12-2026*
-- eseu și secvențe Corola
 
 *Changelog & fișiere: [GitHub](https://github.com/Klipperboi/bac-romana/tree/main)*
