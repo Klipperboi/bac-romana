@@ -2,6 +2,9 @@
 [Bac Română
 ](https://klipperboi.github.io/bac-romana/)
 
+10-12-2026:
+- mod întunecat / luminos
+
 08-12-2026:
 - intrare Joc secund
 
