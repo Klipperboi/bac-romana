@@ -12,7 +12,18 @@
 
     <title>Bac Română</title>
 
-    <link rel="stylesheet" href="styles.css">
+    <script>
+    try {
+        document.documentElement.dataset.theme =
+            localStorage.getItem("bac_theme") === "dark"
+                ? "dark"
+                : "light";
+    } catch {
+        document.documentElement.dataset.theme = "light";
+    }
+</script>
+
+<link rel="stylesheet" href="styles.css">
     <script src="scripts.js" defer></script>
     <script src="https://cdn.jsdelivr.net/npm/marked@15.0.12/marked.min.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/dompurify@3.2.6/dist/purify.min.js"></script>
@@ -115,12 +126,90 @@
 
 
         </nav>
+
+        <div class="sidebar-footer">
+            <button class="theme-toggle"
+                    type="button"
+                    aria-label="Activează modul întunecat"
+                    aria-pressed="false">
+
+                <svg class="theme-moon"
+                     xmlns="http://www.w3.org/2000/svg"
+                     viewBox="0 0 24 24"
+                     fill="none"
+                     stroke="currentColor"
+                     stroke-width="1.6"
+                     stroke-linecap="round"
+                     stroke-linejoin="round"
+                     aria-hidden="true">
+                    <path d="M20.9 13.35A9 9 0 0 1 10.65 3.1
+                             9 9 0 1 0 20.9 13.35Z"/>
+                </svg>
+
+                <svg class="theme-sun"
+                     xmlns="http://www.w3.org/2000/svg"
+                     viewBox="0 0 24 24"
+                     fill="none"
+                     stroke="currentColor"
+                     stroke-width="1.6"
+                     stroke-linecap="round"
+                     aria-hidden="true">
+                    <circle cx="12" cy="12" r="4"/>
+                    <path d="M12 2v2M12 20v2M2 12h2M20 12h2
+                             M4.93 4.93l1.42 1.42
+                             M17.65 17.65l1.42 1.42
+                             M4.93 19.07l1.42-1.42
+                             M17.65 6.35l1.42-1.42"/>
+                </svg>
+
+                <span class="theme-label">Mod întunecat</span>
+            </button>
+        </div>
     </aside>
 
-    <header class="mobile-header">
-        <span>Bacalaureat · Română</span>
-        <button id="menu-toggle" type="button" aria-label="Deschide cuprinsul" aria-expanded="false">☰</button>
-    </header>
+<header class="mobile-header">
+    <button id="menu-toggle"
+            type="button"
+            aria-label="Deschide cuprinsul"
+            aria-expanded="false">☰</button>
+
+    <span>Bacalaureat · Română</span>
+
+    <button class="theme-toggle"
+            type="button"
+            aria-label="Activează modul întunecat"
+            aria-pressed="false">
+
+        <svg class="theme-moon"
+             xmlns="http://www.w3.org/2000/svg"
+             viewBox="0 0 24 24"
+             fill="none"
+             stroke="currentColor"
+             stroke-width="1.6"
+             stroke-linecap="round"
+             stroke-linejoin="round"
+             aria-hidden="true">
+            <path d="M20.9 13.35A9 9 0 0 1 10.65 3.1
+                     9 9 0 1 0 20.9 13.35Z"/>
+        </svg>
+
+        <svg class="theme-sun"
+             xmlns="http://www.w3.org/2000/svg"
+             viewBox="0 0 24 24"
+             fill="none"
+             stroke="currentColor"
+             stroke-width="1.6"
+             stroke-linecap="round"
+             aria-hidden="true">
+            <circle cx="12" cy="12" r="4"/>
+            <path d="M12 2v2M12 20v2M2 12h2M20 12h2
+                     M4.93 4.93l1.42 1.42
+                     M17.65 17.65l1.42 1.42
+                     M4.93 19.07l1.42-1.42
+                     M17.65 6.35l1.42-1.42"/>
+        </svg>
+    </button>
+</header>
 
     <nav class="section-navigation" id="section-navigation" hidden>
         <select id="section-select" aria-label="Navigare între secțiuni">
