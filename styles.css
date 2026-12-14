@@ -1264,3 +1264,66 @@ body {
         animation-duration: 0.01ms !important;
     }
 }
+
+@media print {
+    #riga-crypto-opera .text-content {
+        column-count: 2;
+        column-gap: 1cm;
+    }
+
+    #riga-crypto-opera .text-content p {
+        break-inside: avoid;
+        page-break-inside: avoid;
+    }
+}
+
+.sidebar {
+    --scrollbar-width: 6px;
+    overflow: visible;
+}
+
+.sidebar::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 100%;
+    width: var(--scrollbar-width);
+    background: var(--sidebar-background);
+    pointer-events: none;
+    z-index: -1;
+}
+
+.sidebar .toc {
+    flex: 1;
+    min-height: 0;
+    width: calc(100% + var(--scrollbar-width));
+    max-width: none;
+    flex-shrink: 0;
+    align-self: flex-start;
+    overflow-y: auto;
+    overflow-x: hidden;
+    scrollbar-gutter: stable;
+    scrollbar-width: auto;
+    scrollbar-color: auto;
+    box-sizing: border-box;
+}
+
+.sidebar .toc::-webkit-scrollbar {
+    width: var(--scrollbar-width);
+}
+
+.sidebar .toc::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+.sidebar .toc::-webkit-scrollbar-thumb {
+    background: var(--sidebar-scrollbar);
+    border-radius: 6px;
+}
+
+@media (max-width: 768px) {
+    .sidebar:not(.open)::after {
+        display: none;
+    }
+}
