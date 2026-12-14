@@ -23,10 +23,12 @@ Materialele sunt realizate și redactate în colaborare; pentru fiecare operă e
 
 # Ultimele actualizări
 
+*14-11-2026*
+- intrare & poezie Riga Crypto
+- coloane Riga Crypto
+
 *10-12-2026*
 - mod întunecat / luminos
-
-*08-12-2026*
-- intrare Joc secund
+- poezie Joc secund
 
 *Changelog & fișiere: [GitHub](https://github.com/Klipperboi/bac-romana/tree/main)*
