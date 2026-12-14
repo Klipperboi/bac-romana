@@ -2,8 +2,12 @@
 [Bac Română
 ](https://klipperboi.github.io/bac-romana/)
 
+14-12-2026:
+- intrare & operă Riga Crypto
+
 10-12-2026:
 - mod întunecat / luminos
+- operă Joc secund
 
 08-12-2026:
 - intrare Joc secund
