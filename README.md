@@ -4,6 +4,7 @@
 
 14-12-2026:
 - intrare & operă Riga Crypto
+- scroll meniu cuprins
 
 10-12-2026:
 - mod întunecat / luminos
