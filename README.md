@@ -3,7 +3,8 @@
 ](https://klipperboi.github.io/bac-romana/)
 
 14-12-2026:
-- intrare & operă Riga Crypto
+- intrare & poezie Riga Crypto
+- coloane Riga Crypto
 - scroll meniu cuprins
 
 10-12-2026:
