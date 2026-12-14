@@ -26,6 +26,7 @@ Materialele sunt realizate și redactate în colaborare; pentru fiecare operă e
 *14-11-2026*
 - intrare & poezie Riga Crypto
 - coloane Riga Crypto
+- scroll meniu cuprins
 
 *10-12-2026*
 - mod întunecat / luminos
